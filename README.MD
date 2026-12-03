@@ -7,4 +7,3 @@
 - vendedor (loja)
 - estoque
 - transportadora
-
